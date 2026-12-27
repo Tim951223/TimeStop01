@@ -1,0 +1,22 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+*.opendb
+*.log
+*.tmp
+*.bak
+
+# Local backup and per-user editor settings
+/Backup_TimeStop_v1/
+/Config/DefaultEditorPerProjectUserSettings.ini
